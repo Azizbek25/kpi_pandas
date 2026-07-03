@@ -77,3 +77,7 @@ top_3_st = df.groupby('group').head(3)
 
 
 print('hello')
+
+
+def func():
+    ...
