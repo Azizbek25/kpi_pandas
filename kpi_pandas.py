@@ -70,6 +70,10 @@ sum_scr = df[['q1', 'q2', 'q3', 'q4']].sum()
 df['avg_score'] = df[['q1', 'q2', 'q3', 'q4']].mean(axis=1)
 df = df.sort_values(['group', 'avg_score'])
 top_3_st = df.groupby('group').head(3)
-print(top_3_st[["group", "first_name", "last_name", "avg_score"]])
+# print(top_3_st[["group", "first_name", "last_name", "avg_score"]])
 
 # =================================
+
+
+
+print('hello')
